@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b9a620f7bd5de2b419763e7b8241163f, type: 3}
+  m_Name: Map Import Config
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::TDMapImportConfig
+  grassTile: {fileID: 11400000, guid: 7b6e368fc0ee90b4ca09e0f71344589a, type: 2}
+  pathTile: {fileID: 11400000, guid: b52eb31537a3c0f4d9b909925745af72, type: 2}
+  buildTile: {fileID: 11400000, guid: 34303d25145ab104f8fabf97fe65552d, type: 2}
+  obstacleTile: {fileID: 11400000, guid: 853d7dd686de7db41aa60f07b5998ecb, type: 2}
+  spawnTile: {fileID: 11400000, guid: c7f1a460e9e846245ab7f07dc9fc0538, type: 2}
+  baseTile: {fileID: 11400000, guid: c7f1a460e9e846245ab7f07dc9fc0538, type: 2}
+  spawnPointPrefab: {fileID: 0}
+  basePrefab: {fileID: 0}
